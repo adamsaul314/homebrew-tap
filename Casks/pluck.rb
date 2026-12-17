@@ -4,21 +4,21 @@ cask "pluck" do
 
   on_macos do
     on_arm do
-      sha256 "d1efe37eb5da229a4aa51110d5f93bac4d26b41789c0914466c6344684ec5ab8"
+      sha256 "0b1acc6325fd4cc6b57bbc7b51418bcd37c04787d15e193ff5c0eb8998d147ea"
       url "https://github.com/adamsaul314/pluck/releases/download/v#{version}/pluck_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "06efecb15e0dcd0d4269c62b6131244616c4c49466e19c9d10093103e5263448"
+      sha256 "e9257803cee5ee106d517afca626f0b31866ddf1f68814c23983e521c0982fcf"
       url "https://github.com/adamsaul314/pluck/releases/download/v#{version}/pluck_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "571b0c50231d254f538725bd7527f12149848a4aaab224b65544d7a89b50c5c8"
+      sha256 "f713975b5f510a035bdf289322eb1eba209f54e79377902869b5c45f75e5dc11"
       url "https://github.com/adamsaul314/pluck/releases/download/v#{version}/pluck_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "585809e3ce1f582706e3af89a95b3cc56f7189527e504187f78ae503dcc4638e"
+      sha256 "a6158775fd9f81a7f1ae36b9d12c5582bab18a2078ca013c9a509961ba4d9ce0"
       url "https://github.com/adamsaul314/pluck/releases/download/v#{version}/pluck_#{version}_linux_amd64.tar.gz"
     end
   end
